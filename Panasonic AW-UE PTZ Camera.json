@@ -17,8 +17,7 @@
         11,
         12,
         13,
-        14,
-        15
+        14
       ],
       "commands" : [
         {
@@ -27,7 +26,7 @@
           "command" : "\/cgi-bin\/aw_ptz?cmd=#O1&res=1",
           "encoding" : "ascii",
           "id" : 1,
-          "isHidden" : false,
+          "isHidden" : true,
           "isLocked" : true,
           "isMuteToggle" : false,
           "isPowerCommand" : true,
@@ -42,7 +41,7 @@
           "command" : "\/cgi-bin\/aw_ptz?cmd=#O0&res=1",
           "encoding" : "ascii",
           "id" : 2,
-          "isHidden" : false,
+          "isHidden" : true,
           "isLocked" : true,
           "isMuteToggle" : false,
           "isPowerCommand" : true,
@@ -54,152 +53,152 @@
         {
           "addToScene" : false,
           "cmdType" : "button",
-          "command" : "\/cgi-bin\/aw_ptz?cmd=#T60&res=1",
+          "command" : "\/cgi-bin\/aw_ptz?cmd=#T65&res=1",
           "encoding" : "ascii",
           "id" : 3,
           "isHidden" : false,
-          "isLocked" : false,
+          "isLocked" : true,
           "isMuteToggle" : false,
           "isPowerCommand" : false,
           "name" : "Up",
           "repeatInterval" : 0,
           "scenes" : "Scene 1",
-          "unitSymbol" : ""
+          "unitSymbol" : "%"
         },
         {
           "addToScene" : false,
           "cmdType" : "button",
-          "command" : "\/cgi-bin\/aw_ptz?cmd=#T40&res=1",
+          "command" : "\/cgi-bin\/aw_ptz?cmd=#T35&res=1",
           "encoding" : "ascii",
           "id" : 4,
           "isHidden" : false,
-          "isLocked" : false,
+          "isLocked" : true,
           "isMuteToggle" : false,
           "isPowerCommand" : false,
           "name" : "Down",
           "repeatInterval" : 0,
           "scenes" : "Scene 1",
-          "unitSymbol" : ""
+          "unitSymbol" : "%"
         },
         {
           "addToScene" : false,
           "cmdType" : "button",
-          "command" : "\/cgi-bin\/aw_ptz?cmd=#P30&res=1",
+          "command" : "\/cgi-bin\/aw_ptz?cmd=#P35&res=1",
           "encoding" : "ascii",
           "id" : 5,
           "isHidden" : false,
-          "isLocked" : false,
+          "isLocked" : true,
           "isMuteToggle" : false,
           "isPowerCommand" : false,
           "name" : "Left",
           "repeatInterval" : 0,
           "scenes" : "Scene 1",
-          "unitSymbol" : ""
+          "unitSymbol" : "%"
         },
         {
           "addToScene" : false,
           "cmdType" : "button",
-          "command" : "\/cgi-bin\/aw_ptz?cmd=#P70&res=1",
+          "command" : "\/cgi-bin\/aw_ptz?cmd=#P65&res=1",
           "encoding" : "ascii",
           "id" : 6,
           "isHidden" : false,
-          "isLocked" : false,
+          "isLocked" : true,
           "isMuteToggle" : false,
           "isPowerCommand" : false,
           "name" : "Right",
           "repeatInterval" : 0,
           "scenes" : "Scene 1",
-          "unitSymbol" : ""
+          "unitSymbol" : "%"
         },
         {
           "addToScene" : false,
           "cmdType" : "button",
-          "command" : "\/cgi-bin\/aw_ptz?cmd=#T50&res=1",
+          "command" : "\/cgi-bin\/aw_ptz?cmd=#PTS5050&res=1",
           "encoding" : "ascii",
           "id" : 7,
           "isHidden" : false,
-          "isLocked" : false,
+          "isLocked" : true,
           "isMuteToggle" : false,
           "isPowerCommand" : false,
           "name" : "Stop",
           "repeatInterval" : 0,
           "scenes" : "Scene 1",
-          "unitSymbol" : ""
+          "unitSymbol" : "%"
         },
         {
           "addToScene" : false,
           "cmdType" : "button",
-          "command" : "\/cgi-bin\/aw_ptz?cmd=#Z90&res=1",
+          "command" : "\/cgi-bin\/aw_ptz?cmd=#Z80&res=1",
           "encoding" : "ascii",
           "id" : 8,
           "isHidden" : false,
-          "isLocked" : false,
+          "isLocked" : true,
           "isMuteToggle" : false,
           "isPowerCommand" : false,
           "name" : "Zoom +",
           "repeatInterval" : 0,
           "scenes" : "Scene 1",
-          "unitSymbol" : ""
+          "unitSymbol" : "%"
         },
         {
           "addToScene" : false,
           "cmdType" : "button",
-          "command" : "\/cgi-bin\/aw_ptz?cmd=#Z01&res=1",
+          "command" : "\/cgi-bin\/aw_ptz?cmd=#Z20&res=1",
           "encoding" : "ascii",
           "id" : 9,
           "isHidden" : false,
-          "isLocked" : false,
+          "isLocked" : true,
           "isMuteToggle" : false,
           "isPowerCommand" : false,
           "name" : "Zoom -",
           "repeatInterval" : 0,
           "scenes" : "Scene 1",
-          "unitSymbol" : ""
+          "unitSymbol" : "%"
         },
         {
-          "addToScene" : false,
+          "addToScene" : true,
           "cmdType" : "button",
           "command" : "\/cgi-bin\/aw_ptz?cmd=#R00&res=1",
           "encoding" : "ascii",
           "id" : 10,
           "isHidden" : false,
-          "isLocked" : false,
+          "isLocked" : true,
           "isMuteToggle" : false,
           "isPowerCommand" : false,
           "name" : "Preset 1",
           "repeatInterval" : 0,
           "scenes" : "Scene 1",
-          "unitSymbol" : ""
+          "unitSymbol" : "%"
         },
         {
-          "addToScene" : false,
+          "addToScene" : true,
           "cmdType" : "button",
           "command" : "\/cgi-bin\/aw_ptz?cmd=#R01&res=1",
           "encoding" : "ascii",
           "id" : 11,
           "isHidden" : false,
-          "isLocked" : false,
+          "isLocked" : true,
           "isMuteToggle" : false,
           "isPowerCommand" : false,
           "name" : "Preset 2",
           "repeatInterval" : 0,
-          "scenes" : "Scene 1",
-          "unitSymbol" : ""
+          "scenes" : "Scene 6",
+          "unitSymbol" : "%"
         },
         {
-          "addToScene" : false,
+          "addToScene" : true,
           "cmdType" : "button",
           "command" : "\/cgi-bin\/aw_ptz?cmd=#R02&res=1",
           "encoding" : "ascii",
           "id" : 12,
           "isHidden" : false,
-          "isLocked" : false,
+          "isLocked" : true,
           "isMuteToggle" : false,
           "isPowerCommand" : false,
           "name" : "Preset 3",
           "repeatInterval" : 0,
-          "scenes" : "Scene 1",
-          "unitSymbol" : ""
+          "scenes" : "Scene 6",
+          "unitSymbol" : "%"
         },
         {
           "addToScene" : false,
@@ -219,24 +218,9 @@
         {
           "addToScene" : false,
           "cmdType" : "button",
-          "command" : "\/cgi-bin\/aw_ptz?cmd=#P50&res=1",
-          "encoding" : "ascii",
-          "id" : 14,
-          "isHidden" : false,
-          "isLocked" : false,
-          "isMuteToggle" : false,
-          "isPowerCommand" : false,
-          "name" : "Stop LR",
-          "repeatInterval" : 0,
-          "scenes" : "Scene 1",
-          "unitSymbol" : ""
-        },
-        {
-          "addToScene" : false,
-          "cmdType" : "button",
           "command" : "\/cgi-bin\/aw_ptz?cmd=#Z50&res=1",
           "encoding" : "ascii",
-          "id" : 15,
+          "id" : 14,
           "isHidden" : false,
           "isLocked" : false,
           "isMuteToggle" : false,
@@ -247,8 +231,8 @@
           "unitSymbol" : ""
         }
       ],
-      "id" : "533419D4-840B-4A70-B790-2FD477B61448",
-      "ip" : "192.168.0.21",
+      "id" : "4FA2BAB0-4269-448A-AF23-1B42130BBBA0",
+      "ip" : "192.168.0.10",
       "name" : "PTZ Camera Panasonic AW-UE",
       "password" : "admin",
       "port" : 80,
@@ -256,6 +240,6 @@
       "username" : "admin"
     }
   ],
-  "exportDate" : "2026-07-30T14:08:42Z",
+  "exportDate" : "2026-11-13T13:12:13Z",
   "version" : "v.1.1.1"
 }
