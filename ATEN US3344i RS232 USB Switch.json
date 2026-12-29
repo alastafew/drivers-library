@@ -1,0 +1,95 @@
+{
+  "deviceCount": 1,
+  "devices": [
+    {
+      "category": "Other",
+      "commandOrder": [1, 2, 3, 4, 5],
+      "commands": [
+        {
+          "addToScene": false,
+          "cmdType": "button",
+          "command": "sw p01\r",
+          "encoding": "ascii",
+          "id": 1,
+          "isHidden": false,
+          "isLocked": false,
+          "isMuteToggle": false,
+          "isPowerCommand": false,
+          "name": "Select PC 1",
+          "repeatInterval": 0,
+          "scenes": "Scene 1",
+          "unitSymbol": ""
+        },
+        {
+          "addToScene": false,
+          "cmdType": "button",
+          "command": "sw p02\r",
+          "encoding": "ascii",
+          "id": 2,
+          "isHidden": false,
+          "isLocked": false,
+          "isMuteToggle": false,
+          "isPowerCommand": false,
+          "name": "Select PC 2",
+          "repeatInterval": 0,
+          "scenes": "Scene 1",
+          "unitSymbol": ""
+        },
+        {
+          "addToScene": false,
+          "cmdType": "button",
+          "command": "sw p03\r",
+          "encoding": "ascii",
+          "id": 3,
+          "isHidden": false,
+          "isLocked": false,
+          "isMuteToggle": false,
+          "isPowerCommand": false,
+          "name": "Select PC 3",
+          "repeatInterval": 0,
+          "scenes": "Scene 1",
+          "unitSymbol": ""
+        },
+        {
+          "addToScene": false,
+          "cmdType": "button",
+          "command": "sw p04\r",
+          "encoding": "ascii",
+          "id": 4,
+          "isHidden": false,
+          "isLocked": false,
+          "isMuteToggle": false,
+          "isPowerCommand": false,
+          "name": "Select PC 4",
+          "repeatInterval": 0,
+          "scenes": "Scene 1",
+          "unitSymbol": ""
+        },
+        {
+          "addToScene": false,
+          "cmdType": "button",
+          "command": "sw next\r",
+          "encoding": "ascii",
+          "id": 5,
+          "isHidden": false,
+          "isLocked": false,
+          "isMuteToggle": false,
+          "isPowerCommand": false,
+          "name": "Next PC",
+          "repeatInterval": 0,
+          "scenes": "Scene 1",
+          "unitSymbol": ""
+        }
+      ],
+      "id": "ATEN-US3344I",
+      "ip": "192.168.0.100",
+      "name": "ATEN US3344i RS232",
+      "password": "",
+      "port": 4001,
+      "protocolType": "tcp",
+      "username": ""
+    }
+  ],
+  "exportDate": "2026-07-03T12:00:00Z",
+  "version": "v.1.1.1"
+}
