@@ -201,7 +201,7 @@
       ],
       "id" : "DDBECB2D-E98B-4CCC-84C6-F65E0CA1D439",
       "ip" : "192.168.0.100",
-      "name" : "Epson projectors ESC/VP21",
+      "name" : "Epson projectors ESC_VP21",
       "password" : "",
       "port" : 3629,
       "protocolType" : "tcp",
