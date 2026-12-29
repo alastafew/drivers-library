@@ -1,0 +1,177 @@
+{
+  "deviceCount" : 1,
+  "devices" : [
+    {
+      "category" : "Audio",
+      "commandOrder" : [
+        1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+      ],
+      "commands" : [
+        {
+          "addToScene" : false,
+          "cmdType" : "button",
+          "command" : "EVENT C[1].Z[1]!ZoneOn\\r",
+          "encoding" : "ascii",
+          "id" : 1,
+          "isHidden" : false,
+          "isLocked" : true,
+          "isMuteToggle" : false,
+          "isPowerCommand" : true,
+          "name" : "Zone 1 On",
+          "repeatInterval" : 0,
+          "scenes" : "Scene 1",
+          "unitSymbol" : ""
+        },
+        {
+          "addToScene" : false,
+          "cmdType" : "button",
+          "command" : "EVENT C[1].Z[1]!ZoneOff\\r",
+          "encoding" : "ascii",
+          "id" : 2,
+          "isHidden" : false,
+          "isLocked" : true,
+          "isMuteToggle" : false,
+          "isPowerCommand" : true,
+          "name" : "Zone 1 Off",
+          "repeatInterval" : 0,
+          "scenes" : "Scene 1",
+          "unitSymbol" : ""
+        },
+        {
+          "addToScene" : false,
+          "cmdType" : "button",
+          "command" : "EVENT C[1].Z[1]!KeyPress VolumeUp\\r",
+          "encoding" : "ascii",
+          "id" : 3,
+          "isHidden" : false,
+          "isLocked" : false,
+          "isMuteToggle" : false,
+          "isPowerCommand" : false,
+          "name" : "Zone 1 Volume +",
+          "repeatInterval" : 0,
+          "scenes" : "Scene 1",
+          "unitSymbol" : ""
+        },
+        {
+          "addToScene" : false,
+          "cmdType" : "button",
+          "command" : "EVENT C[1].Z[1]!KeyPress VolumeDown\\r",
+          "encoding" : "ascii",
+          "id" : 4,
+          "isHidden" : false,
+          "isLocked" : false,
+          "isMuteToggle" : false,
+          "isPowerCommand" : false,
+          "name" : "Zone 1 Volume -",
+          "repeatInterval" : 0,
+          "scenes" : "Scene 1",
+          "unitSymbol" : ""
+        },
+        {
+          "addToScene" : false,
+          "cmdType" : "button",
+          "command" : "EVENT C[1].Z[1]!KeyPress Mute\\r",
+          "encoding" : "ascii",
+          "id" : 5,
+          "isHidden" : false,
+          "isLocked" : false,
+          "isMuteToggle" : false,
+          "isPowerCommand" : false,
+          "name" : "Zone 1 Mute Toggle",
+          "repeatInterval" : 0,
+          "scenes" : "Scene 1",
+          "unitSymbol" : ""
+        },
+        {
+          "addToScene" : false,
+          "cmdType" : "slider",
+          "command" : "EVENT C[1].Z[1]!KeyPress Volume {$V}\\r",
+          "encoding" : "ascii",
+          "id" : 6,
+          "isHidden" : false,
+          "isLocked" : false,
+          "isMuteToggle" : false,
+          "isPowerCommand" : false,
+          "name" : "Zone 1 Volume",
+          "repeatInterval" : 0,
+          "scenes" : "Scene 1",
+          "unitSymbol" : "",
+          "valueRange" : {
+            "max" : 50,
+            "min" : 0
+          }
+        },
+        {
+          "addToScene" : false,
+          "cmdType" : "button",
+          "command" : "EVENT C[1].Z[1]!SelectSource 1\\r",
+          "encoding" : "ascii",
+          "id" : 7,
+          "isHidden" : false,
+          "isLocked" : false,
+          "isMuteToggle" : false,
+          "isPowerCommand" : false,
+          "name" : "Source 1",
+          "repeatInterval" : 0,
+          "scenes" : "Scene 1",
+          "unitSymbol" : ""
+        },
+        {
+          "addToScene" : false,
+          "cmdType" : "button",
+          "command" : "EVENT C[1].Z[1]!SelectSource 2\\r",
+          "encoding" : "ascii",
+          "id" : 8,
+          "isHidden" : false,
+          "isLocked" : false,
+          "isMuteToggle" : false,
+          "isPowerCommand" : false,
+          "name" : "Source 2",
+          "repeatInterval" : 0,
+          "scenes" : "Scene 1",
+          "unitSymbol" : ""
+        },
+        {
+          "addToScene" : false,
+          "cmdType" : "button",
+          "command" : "EVENT C[1].Z[1]!SelectSource 3\\r",
+          "encoding" : "ascii",
+          "id" : 9,
+          "isHidden" : false,
+          "isLocked" : false,
+          "isMuteToggle" : false,
+          "isPowerCommand" : false,
+          "name" : "Source 3",
+          "repeatInterval" : 0,
+          "scenes" : "Scene 1",
+          "unitSymbol" : ""
+        },
+        {
+          "addToScene" : false,
+          "cmdType" : "button",
+          "command" : "EVENT C[1]!AllOff\\r",
+          "encoding" : "ascii",
+          "id" : 10,
+          "isHidden" : false,
+          "isLocked" : false,
+          "isMuteToggle" : false,
+          "isPowerCommand" : false,
+          "name" : "All Zones Off",
+          "repeatInterval" : 0,
+          "scenes" : "Scene 1",
+          "unitSymbol" : ""
+        }
+      ],
+      "id" : "1003A1B2-C3D4-4E5F-8A9B-010203040503",
+      "ip" : "192.168.0.126",
+      "name" : "Russound RIO Controller",
+      "password" : "",
+      "port" : 9621,
+      "protocolType" : "tcp",
+      "username" : ""
+    }
+  ],
+  "exportDate" : "2026-12-29T15:13:00Z",
+  "version" : "v.1.1.1"
+}
+
