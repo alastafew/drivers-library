@@ -1,0 +1,101 @@
+{
+  "deviceCount" : 1,
+  "devices" : [
+    {
+      "category" : "Other",
+      "commandOrder" : [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "commands" : [
+        {
+          "addToScene" : false,
+          "cmdType" : "button",
+          "command" : "\\u0002PON\\u0003",
+          "encoding" : "ascii",
+          "id" : 1,
+          "isHidden" : false,
+          "isLocked" : true,
+          "isMuteToggle" : false,
+          "isPowerCommand" : true,
+          "name" : "Power On",
+          "repeatInterval" : 0,
+          "scenes" : "Scene 1",
+          "unitSymbol" : ""
+        },
+        {
+          "addToScene" : false,
+          "cmdType" : "button",
+          "command" : "\\u0002POF\\u0003",
+          "encoding" : "ascii",
+          "id" : 2,
+          "isHidden" : false,
+          "isLocked" : true,
+          "isMuteToggle" : false,
+          "isPowerCommand" : true,
+          "name" : "Power Off",
+          "repeatInterval" : 0,
+          "scenes" : "Scene 1",
+          "unitSymbol" : ""
+        },
+        {
+          "addToScene" : false,
+          "cmdType" : "button",
+          "command" : "\\u0002IIS:HD1\\u0003",
+          "encoding" : "ascii",
+          "id" : 3,
+          "isHidden" : false,
+          "isLocked" : false,
+          "isMuteToggle" : false,
+          "isPowerCommand" : false,
+          "name" : "Set HDMI 1",
+          "repeatInterval" : 0,
+          "scenes" : "Scene 1",
+          "unitSymbol" : ""
+        },
+        {
+          "addToScene" : false,
+          "cmdType" : "button",
+          "command" : "\\u0002IIS:HD2\\u0003",
+          "encoding" : "ascii",
+          "id" : 4,
+          "isHidden" : false,
+          "isLocked" : false,
+          "isMuteToggle" : false,
+          "isPowerCommand" : false,
+          "name" : "Set HDMI 2",
+          "repeatInterval" : 0,
+          "scenes" : "Scene 1",
+          "unitSymbol" : ""
+        },
+        {
+          "addToScene" : false,
+          "cmdType" : "button",
+          "command" : "\\u0002OSH:{$V}\\u0003",
+          "encoding" : "ascii",
+          "id" : 5,
+          "isHidden" : false,
+          "isLocked" : false,
+          "isMuteToggle" : true,
+          "isPowerCommand" : false,
+          "name" : "Volume Mute",
+          "repeatInterval" : 0,
+          "scenes" : "Scene 1",
+          "unitSymbol" : ""
+        }
+      ],
+      "id" : "593021A5-D0E3-4F22-C287-B37F92E70E5B",
+      "ip" : "192.168.0.113",
+      "name" : "Panasonic PT Projectors",
+      "password" : "",
+      "port" : 1024,
+      "protocolType" : "tcp",
+      "username" : ""
+    }
+  ],
+  "exportDate" : "2026-12-29T11:13:00Z",
+  "version" : "v.1.1.1"
+}
